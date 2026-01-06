@@ -1,0 +1,97 @@
+/* MAIN CONTAINER */
+.category-container {
+  padding: 25px;
+  font-family: "Inter", sans-serif;
+}
+
+/* HEADER */
+.category-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.category-header h2 {
+  font-size: 28px;
+  color: #2d3436;
+  margin: 0;
+}
+
+/* ADD BUTTON */
+.btn.primary {
+  padding: 10px 20px;
+  background: #0984e3;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn.primary:hover {
+  background: #0772c9;
+}
+
+/* TABLE */
+.category-table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.category-table th {
+  background: #f1f2f6;
+  text-align: left;
+  padding: 14px;
+  font-weight: 600;
+  color: #2d3436;
+}
+
+.category-table td {
+  padding: 14px;
+  border-bottom: 1px solid #dfe6e9;
+  color: #2d3436;
+}
+
+.category-table tr:last-child td {
+  border-bottom: none;
+}
+
+.category-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+/* EMPTY MESSAGE */
+.empty {
+  text-align: center;
+  padding: 20px;
+  color: #636e72;
+  font-size: 15px;
+}
+
+/* ACTION BUTTONS */
+.btn {
+  padding: 7px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  background: #dfe6e9;
+}
+
+.btn:hover {
+  background: #b2bec3;
+}
+
+.btn.danger {
+  background: #ff7675;
+  color: white;
+}
+
+.btn.danger:hover {
+  background: #d63031;
+}

@@ -1,0 +1,76 @@
+.invoice-container {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    background: #f5f6fa;
+    min-height: 100vh;
+}
+
+.invoice-card {
+    width: 650px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.1);
+    font-family: "Inter", sans-serif;
+}
+
+.invoice-header h2 {
+    margin: 0;
+    color: #2d3436;
+}
+
+.invoice-details p {
+    margin: 6px 0;
+    color: #555;
+    font-size: 15px;
+}
+
+.items-title {
+    margin-top: 25px;
+    font-size: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+}
+
+.items-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.items-table th {
+    background: #f1f2f6;
+    padding: 10px;
+    text-align: left;
+    color: #2d3436;
+}
+
+.items-table td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.invoice-actions {
+    margin-top: 25px;
+    text-align: right;
+}
+
+.btn {
+    padding: 10px 18px;
+    border: none;
+    background: #0984e3;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #0772c9;
+}
+
+.loading {
+    text-align: center;
+    font-size: 16px;
+    padding: 40px;
+}

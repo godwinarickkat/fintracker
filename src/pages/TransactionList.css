@@ -1,0 +1,110 @@
+.tx-container {
+  max-width: 1100px;
+  margin: 30px auto;
+  font-family: "Inter", sans-serif;
+}
+
+.tx-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.tx-header h2 {
+  font-size: 28px;
+  color: #2d3436;
+  margin: 0;
+}
+
+.btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #dfe6e9;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn.primary {
+  background: #0984e3;
+  color: white;
+}
+
+.btn.primary:hover {
+  background: #0772c9;
+}
+
+.btn.danger {
+  background: #ff5e5e;
+  color: white;
+}
+
+.btn.danger:hover {
+  background: #d64444;
+}
+
+.btn.small {
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.tx-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.tx-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tx-table th {
+  background: #f1f2f6;
+  padding: 14px;
+  text-align: left;
+  font-weight: 600;
+  color: #2d3436;
+}
+
+.tx-table td {
+  padding: 14px;
+  border-bottom: 1px solid #ececec;
+  color: #2d3436;
+}
+
+.tx-table tr:hover {
+  background: #fafafa;
+}
+
+.empty {
+  text-align: center;
+  padding: 20px;
+  color: #636e72;
+  font-size: 15px;
+}
+
+/* Type badges */
+.badge {
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  color: black;
+}
+
+.badge.expense {
+  background: #ff7675;
+}
+
+.badge.income {
+  background: #00b894;
+}
+
+/* Actions buttons layout */
+.tx-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}

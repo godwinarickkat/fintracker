@@ -1,0 +1,296 @@
+/* /* ------------------------------
+   GLOBAL LAYOUT & RESET
+--------------------------------*/
+body {
+    margin: 0;
+    padding: 0;
+    background: #f3f4f6;
+    font-family: "Inter", sans-serif;
+    color: #111827;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* ------------------------------
+   PAGE HEADERS
+--------------------------------*/
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.header h2 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* ------------------------------
+   CARD
+--------------------------------*/
+.card,
+.form-card,
+.tx-card {
+    background: white;
+    padding: 20px 25px;
+    border-radius: 12px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.06);
+    margin-bottom: 20px;
+}
+
+/* ------------------------------
+   TABLE
+--------------------------------*/
+.table,
+.tx-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td,
+.tx-table th,
+.tx-table td {
+    padding: 12px 8px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.table th,
+.tx-table th {
+    background: #f9fafb;
+    font-weight: 600;
+    text-align: left;
+    font-size: 14px;
+}
+
+.table td,
+.tx-table td {
+    font-size: 14px;
+    color: black;
+}
+
+.empty {
+    text-align: center;
+    padding: 20px;
+    font-style: italic;
+    color: #6b7280;
+}
+
+/* ------------------------------
+   BUTTONS
+--------------------------------*/
+.btn {
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn.primary {
+    background: #2563eb;
+    color: white;
+}
+
+.btn.primary:hover {
+    background: #1e4ed8;
+}
+
+.btn.danger {
+    background: #dc2626;
+    color: white;
+}
+
+.btn.danger:hover {
+    background: #b91c1c;
+}
+
+.btn.small {
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+/* ------------------------------
+   FORM STYLES
+--------------------------------*/
+.form-page {
+    max-width: 700px;
+}
+
+.form-card input,
+.form-card select,
+.sale-item select,
+.sale-item input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.form-card label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: block;
+}
+
+/* ------------------------------
+   BADGES (Income/Expense)
+--------------------------------*/
+.badge {
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    color: white;
+    font-weight: 600;
+}
+
+.badge.income {
+    background: #059669;
+    color: white;
+
+}
+
+.badge.expense {
+    background: #dc2626;
+    color: white;
+
+}
+
+.report-card {
+    flex: 1;
+    background: #f8f9fc;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.report-card h3 {
+    margin: 0;
+    color: #1E2A55;
+    font-size: 18px;
+}
+
+.report-card p {
+    font-size: 22px;
+    margin-top: 10px;
+    font-weight: 600;
+    color: #333;
+}
+
+
+/* ------------------------------
+   TRANSACTION TABLE ACTIONS
+--------------------------------*/
+.tx-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+/* ------------------------------
+   SALE ITEM BOXES
+--------------------------------*/
+.sale-item {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.sale-item select,
+.sale-item input {
+    flex: 1;
+}
+
+.sale-item .btn.small {
+    flex-shrink: 0;
+}
+
+/* ------------------------------
+   TX PAGE STYLING
+--------------------------------*/
+.tx-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.tx-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.tx-header h2 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.tx-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.click-row {
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.click-row:hover {
+    background: #f1f3f5;
+}
+
+.form-card {
+    max-width: 480px;
+    margin: auto;
+    padding: 28px;
+}
+
+.form-title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    font-size: 15px;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px rgba(0, 135, 90, 0.15);
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}

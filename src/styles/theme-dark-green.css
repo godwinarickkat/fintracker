@@ -1,0 +1,403 @@
+/* Theme: Dark Grey + Green accent - Modern Finance UI */
+
+/* ---------- variables ---------- */
+:root {
+    --bg: #0f1720;
+    /* page bg */
+    --panel: #111317;
+    /* card/panel bg */
+    --muted: #9aa5a1;
+    /* muted text */
+    --text: #e6f0ea;
+    /* primary text */
+    --accent: #10b981;
+    /* green accent (emerald 500) */
+    --accent-2: #059669;
+    /* darker green */
+    --danger: #f43f5e;
+    --glass: rgba(255, 255, 255, 0.03);
+    --card-shadow: 0 6px 20px rgba(3, 7, 18, 0.2);
+    --border: rgba(255, 255, 255, 0.04);
+    --glass-2: rgba(255, 255, 255, 0.02);
+    --radius: 12px;
+    --gap: 18px;
+    --max-width: 1200px;
+    --accent-contrast: #052d20;
+}
+
+/* ---------- base ---------- */
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(180deg, #0b0f12 0%, var(--bg) 100%);
+    color: var(--text);
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.45;
+    font-size: 15px;
+}
+
+/* container */
+.app-container {
+    display: flex;
+    min-height: 100vh;
+    gap: var(--gap);
+}
+
+/* ---------- SIDEBAR ---------- */
+.sidebar {
+    width: 260px;
+    background: linear-gradient(180deg, rgba(12, 14, 16, 0.98), rgba(17, 19, 20, 0.98));
+    border-right: 1px solid var(--border);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    position: relative;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 6px;
+}
+
+.brand .logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    display: grid;
+    place-items: center;
+    color: var(--accent-contrast);
+    font-weight: 700;
+    box-shadow: 0 6px 18px rgba(2, 6, 4, 0.45);
+}
+
+.brand h1 {
+    font-size: 18px;
+    margin: 0;
+    color: var(--text);
+    font-weight: 700;
+}
+
+.side-menu {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.side-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    border-radius: 10px;
+    color: var(--muted);
+    cursor: pointer;
+    transition: all 0.18s ease;
+    text-decoration: none;
+    border: 1px solid transparent;
+}
+
+.side-item:hover {
+    background: var(--glass);
+    color: var(--text);
+    transform: translateX(4px);
+}
+
+.side-item.active {
+    background: linear-gradient(90deg, rgba(16, 185, 129, 0.12), rgba(16, 185, 129, 0.06));
+    color: var(--text);
+    box-shadow: inset 0 0 0 1px rgba(16, 185, 129, 0.06);
+    border-left: 3px solid var(--accent);
+}
+
+/* small footer in sidebar */
+.sidebar-footer {
+    margin-top: auto;
+    font-size: 13px;
+    color: var(--muted);
+    background: var(--glass-2);
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ---------- MAIN AREA ---------- */
+.main {
+    flex: 1;
+    padding: 28px;
+    max-width: calc(100% - 260px);
+}
+
+.top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.page-title {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.page-title h2 {
+    margin: 0;
+    font-size: 20px;
+    color: var(--text);
+}
+
+/* ---------- CARDS GRID ---------- */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-gap: var(--gap);
+}
+
+.card {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: var(--card-shadow);
+    border: 1px solid var(--glass);
+}
+
+/* summary cards spanning */
+.summary-card {
+    grid-column: span 3;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: center;
+    min-height: 100px;
+}
+
+.summary-card .metric {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.summary-card .metric .value {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.summary-card .metric .label {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.summary-card .icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.12), rgba(16, 185, 129, 0.06));
+    color: var(--accent);
+    font-weight: 700;
+}
+
+/* charts & panels */
+.panel-large {
+    grid-column: span 6;
+    padding: 18px;
+}
+
+.panel-medium {
+    grid-column: span 4;
+    padding: 18px;
+}
+
+.panel-small {
+    grid-column: span 2;
+    padding: 18px;
+}
+
+.kpi-row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+/* ---------- TABLES ---------- */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.table th,
+.table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+    color: var(--text);
+}
+
+.table thead th {
+    color: var(--muted);
+    font-weight: 700;
+    font-size: 13px;
+    background: transparent;
+    text-align: left;
+}
+
+/* striped rows */
+.table tbody tr:nth-child(odd) {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.005), transparent);
+}
+
+.badge {
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 12px;
+    display: inline-block;
+}
+
+/* income/expense badges */
+.badge.income {
+    background: rgba(16, 185, 129, 0.12);
+    color: var(--accent);
+    border: 1px solid rgba(16, 185, 129, 0.06);
+}
+
+.badge.expense {
+    background: rgba(244, 63, 94, 0.08);
+    color: var(--danger);
+    border: 1px solid rgba(244, 63, 94, 0.04);
+}
+
+/* action buttons */
+.btn {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    background: red;
+    color: var(--text);
+}
+
+.btn.primary {
+    background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    color: var(--accent-contrast);
+    border: none;
+}
+
+.btn.ghost {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--muted);
+}
+
+/* forms */
+.form-row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.input,
+select,
+textarea {
+    background: transparent;
+    border: 1px solid var(--border);
+    padding: 10px 12px;
+    color: black;
+    border-radius: 8px;
+}
+
+.report-card {
+    flex: 1;
+    background: #f8f9fc;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.report-card h3 {
+    margin: 0;
+    color: #1E2A55;
+    font-size: 18px;
+}
+
+.report-card p {
+    font-size: 22px;
+    margin-top: 10px;
+    font-weight: 600;
+    color: #333;
+}
+
+
+/* responsive */
+@media (max-width: 1024px) {
+    .sidebar {
+        width: 72px;
+        padding: 12px;
+    }
+
+    .brand h1 {
+        display: none;
+    }
+
+    .summary-card {
+        grid-column: span 6;
+    }
+
+    .panel-large {
+        grid-column: span 12;
+    }
+
+    .panel-medium {
+        grid-column: span 12;
+    }
+
+    .panel-small {
+        grid-column: span 12;
+    }
+
+    .main {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 640px) {
+    .app-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        overflow: auto;
+    }
+
+    .main {
+        padding: 12px;
+    }
+
+    .summary-card {
+        grid-column: span 12;
+    }
+}

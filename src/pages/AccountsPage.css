@@ -1,0 +1,79 @@
+.accounts-page-container {
+  padding: 25px;
+  font-family: "Inter", sans-serif;
+}
+
+.accounts-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.accounts-header h2 {
+  font-size: 28px;
+  color: #2d3436;
+  margin: 0;
+}
+
+.add-account-btn {
+  padding: 10px 20px;
+  background: #0984e3;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.add-account-btn:hover {
+  background: #0772c9;
+}
+
+.accounts-table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.accounts-table th {
+  background: #f1f2f6;
+  text-align: left;
+  padding: 14px;
+  font-weight: 600;
+  color: #2d3436;
+}
+
+.accounts-table td {
+  padding: 14px;
+  border-bottom: 1px solid #dfe6e9;
+  color: #2d3436;
+}
+
+.accounts-table tr:last-child td {
+  border-bottom: none;
+}
+
+.edit-btn {
+  padding: 7px 12px;
+  background: #00b894;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.edit-btn:hover {
+  background: #009974;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 20px;
+  color: #636e72;
+  font-size: 15px;
+}
